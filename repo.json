@@ -18,11 +18,11 @@
         "TestingDalamudApiLevel":  null,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  105,
+        "DownloadCount":  108,
         "DownloadLinkInstall":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.5.8.0/BazookaLens-7.5.8.0.zip",
         "DownloadLinkTesting":  null,
         "DownloadLinkUpdate":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.5.8.0/BazookaLens-7.5.8.0.zip",
-        "LastUpdate":  "1796147489"
+        "LastUpdate":  1796147489
     },
     {
         "Author":  "bloooowfish",
@@ -46,6 +46,6 @@
         "DownloadLinkInstall":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.5.8.0/WhereIsMyHead-7.5.8.0.zip",
         "DownloadLinkTesting":  null,
         "DownloadLinkUpdate":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.5.8.0/WhereIsMyHead-7.5.8.0.zip",
-        "LastUpdate":  "1794323233"
+        "LastUpdate":  1794323233
     }
 ]

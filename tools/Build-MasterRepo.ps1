@@ -246,7 +246,7 @@ function Get-ProjectVersion {
 function Get-UnixTimeSeconds {
     param([Parameter(Mandatory = $true)][DateTimeOffset] $Value)
 
-    [string] $Value.ToUnixTimeSeconds()
+    [long] $Value.ToUnixTimeSeconds()
 }
 
 function Get-ReleaseInventory {
@@ -425,7 +425,7 @@ function New-StoreEntry {
         Get-UnixTimeSeconds -Value ([DateTimeOffset]::Parse([string] $releaseAsset.Release.published_at))
     }
     else {
-        '0'
+        [long] 0
     }
 
     [ordered]@{

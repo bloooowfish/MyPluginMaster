@@ -133,6 +133,8 @@ foreach ($entry in $entries) {
     $entryNames[[string] $entry.InternalName] = $true
     Assert-True -Condition ($null -ne $entry.IsHide) -Message 'Each repo entry should define IsHide.'
     Assert-True -Condition ($null -ne $entry.DownloadCount) -Message 'Each repo entry should define DownloadCount.'
+    Assert-True -Condition (($entry.LastUpdate -is [int]) -or ($entry.LastUpdate -is [long])) -Message 'Each repo entry should define numeric LastUpdate.'
+    Assert-True -Condition ([long] $entry.LastUpdate -ge 0) -Message 'Each repo entry LastUpdate should be non-negative.'
     Assert-Match -Actual ([string] $entry.DownloadLinkInstall) -Pattern $releaseZipUrlPattern -Message 'Install link should use a GitHub release zip.'
     Assert-Match -Actual ([string] $entry.DownloadLinkUpdate) -Pattern $releaseZipUrlPattern -Message 'Update link should use a GitHub release zip.'
 }
@@ -154,6 +156,8 @@ Assert-Match -Actual $buildScriptText -Pattern 'Resolve-PluginDescriptor' -Messa
 Assert-Match -Actual $buildScriptText -Pattern '\{version\}' -Message 'Build script should still support asset name overrides.'
 Assert-Match -Actual $buildScriptText -Pattern '\$null -eq \$releasePage' -Message 'Build script should stop download-count pagination on empty release pages.'
 Assert-NotMatch -Actual $buildScriptText -Pattern 'UtcNow' -Message 'Build script should not churn LastUpdate for unreleased hidden entries.'
+Assert-Match -Actual $buildScriptText -Pattern '\[long\]\s*\$Value\.ToUnixTimeSeconds\(\)' -Message 'Build script should emit numeric LastUpdate timestamps.'
+Assert-Match -Actual $buildScriptText -Pattern '\[long\]\s*0' -Message 'Build script should use a numeric LastUpdate fallback.'
 Assert-NotMatch -Actual $buildScriptText -Pattern '@\(\$entries\)\s*\|\s*ConvertTo-Json' -Message 'Build script should not pipe repo entries into ConvertTo-Json.'
 
 $updateScriptText = Get-Content -Raw $updateScriptPath
@@ -173,7 +177,7 @@ Assert-Match -Actual $workflowText -Pattern 'workflow_dispatch' -Message 'Update
 Assert-Match -Actual $workflowText -Pattern 'run-name: Update Plugin Repository \$\{\{ inputs\.correlation_id \|\| github\.run_id \}\}' -Message 'Update workflow should expose release-script correlation ids in the run name.'
 Assert-Match -Actual $workflowText -Pattern 'correlation_id:' -Message 'Update workflow should accept an orchestration correlation id.'
 Assert-Match -Actual $workflowText -Pattern 'schedule:' -Message 'Update workflow should have a scheduled fallback for download counts and missed local triggers.'
-Assert-Match -Actual $workflowText -Pattern 'cron:' -Message 'Update workflow should define the scheduled fallback.'
+Assert-Match -Actual $workflowText -Pattern "cron:\s*'17 6,18 \* \* \*'" -Message 'Update workflow should define a 12-hour scheduled fallback.'
 Assert-Match -Actual $workflowText -Pattern 'concurrency:' -Message 'Update workflow should serialize repo.json commits.'
 Assert-Match -Actual $workflowText -Pattern 'plugin-repository-update' -Message 'Update workflow should use one concurrency group for repo.json updates.'
 Assert-NotMatch -Actual $workflowText -Pattern 'repository_dispatch' -Message 'Update workflow should not require cross-repository dispatch tokens.'
