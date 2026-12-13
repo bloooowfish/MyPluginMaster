@@ -10,6 +10,7 @@ https://raw.githubusercontent.com/bloooowfish/MyPluginMaster/refs/heads/main/rep
 
 ## Included Plugins
 
-- Bazooka Lens
-- Where Is My Head
+- [Bazooka Lens](https://github.com/bloooowfish/BazookaLens)
+- [Where Is My Head](https://github.com/bloooowfish/Where-Is-My-Head-Plugin)
+- [Polyphonic](https://github.com/bloooowfish/Polyphonic)
 - And... Maybe more?
