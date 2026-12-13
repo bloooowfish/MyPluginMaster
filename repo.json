@@ -28,7 +28,7 @@
         "Author":  "bloooowfish",
         "Name":  "Polyphonic",
         "InternalName":  "Polyphonic",
-        "AssemblyVersion":  "7.5.8.0",
+        "AssemblyVersion":  "7.58.1.0",
         "TestingAssemblyVersion":  null,
         "Description":  "Play FFXIV Performance with a 6-slot radial chord wheel across 5 pages, live chord modifiers, capo voicing solver, 37/61/88-key wide keyboard mode, and a built-in multi-track MIDI library player powered by a local custom .scd polyphonic mixer (with optional vanilla 50 ms network pacing).",
         "Punchline":  "6-string chord wheel, wide piano keyboard, and local polyphonic MIDI ensemble for FFXIV Performance.",
@@ -46,11 +46,11 @@
         "TestingDalamudApiLevel":  null,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  0,
-        "DownloadLinkInstall":  "https://github.com/bloooowfish/Polyphonic/releases/download/7.5.8.0/Polyphonic-7.5.8.0.zip",
+        "DownloadCount":  1,
+        "DownloadLinkInstall":  "https://github.com/bloooowfish/Polyphonic/releases/download/7.58.1.0/Polyphonic-7.58.1.0.zip",
         "DownloadLinkTesting":  null,
-        "DownloadLinkUpdate":  "https://github.com/bloooowfish/Polyphonic/releases/download/7.5.8.0/Polyphonic-7.5.8.0.zip",
-        "LastUpdate":  1797171335
+        "DownloadLinkUpdate":  "https://github.com/bloooowfish/Polyphonic/releases/download/7.58.1.0/Polyphonic-7.58.1.0.zip",
+        "LastUpdate":  1797185552
     },
     {
         "Author":  "bloooowfish",
