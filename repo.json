@@ -56,7 +56,7 @@
         "Author":  "bloooowfish",
         "Name":  "Where Is My Head",
         "InternalName":  "WhereIsMyHead",
-        "AssemblyVersion":  "7.58.0.2",
+        "AssemblyVersion":  "7.58.1.0",
         "TestingAssemblyVersion":  null,
         "Description":  "It helps you save on electricity bills by blocking 3D rendering.",
         "Punchline":  "Control internal render policy from Dalamud.",
@@ -70,10 +70,10 @@
         "TestingDalamudApiLevel":  null,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  183,
-        "DownloadLinkInstall":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.58.0.2/WhereIsMyHead-7.58.0.2.zip",
+        "DownloadCount":  184,
+        "DownloadLinkInstall":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.58.1.0/WhereIsMyHead-7.58.1.0.zip",
         "DownloadLinkTesting":  null,
-        "DownloadLinkUpdate":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.58.0.2/WhereIsMyHead-7.58.0.2.zip",
-        "LastUpdate":  1797402294
+        "DownloadLinkUpdate":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.58.1.0/WhereIsMyHead-7.58.1.0.zip",
+        "LastUpdate":  1797404688
     }
 ]
