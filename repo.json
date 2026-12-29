@@ -26,8 +26,8 @@
     },
     {
         "Author":  "bloooowfish",
-        "Name":  "Leap of Faith Prototype",
-        "InternalName":  "LeapOfFaith.Recorder",
+        "Name":  "BunnyHopper",
+        "InternalName":  "BunnyHopper",
         "AssemblyVersion":  "7.58.1.0",
         "TestingAssemblyVersion":  null,
         "Description":  "Identifies Leap of Faith course variants on entry, tracks incremental AOI trophy spawns and 0x034E/0x014E server packets, renders live 3D maneuver overlays, and records 60Hz telemetry.",
@@ -39,16 +39,16 @@
                      "capture",
                      "overlay"
                  ],
-        "RepoUrl":  "https://github.com/bloooowfish/LeapOfFaithResearch",
+        "RepoUrl":  "https://github.com/bloooowfish/BunnyHopper",
         "DalamudApiLevel":  15,
         "TestingDalamudApiLevel":  null,
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "DownloadLinkInstall":  "https://github.com/bloooowfish/LeapOfFaithResearch/releases/download/7.58.1.0/LeapOfFaith.Recorder-7.58.1.0.zip",
+        "DownloadLinkInstall":  "https://github.com/bloooowfish/BunnyHopper/releases/download/7.58.1.0/BunnyHopper-7.58.1.0.zip",
         "DownloadLinkTesting":  null,
-        "DownloadLinkUpdate":  "https://github.com/bloooowfish/LeapOfFaithResearch/releases/download/7.58.1.0/LeapOfFaith.Recorder-7.58.1.0.zip",
-        "LastUpdate":  1798563930
+        "DownloadLinkUpdate":  "https://github.com/bloooowfish/BunnyHopper/releases/download/7.58.1.0/BunnyHopper-7.58.1.0.zip",
+        "LastUpdate":  1798566971
     },
     {
         "Author":  "bloooowfish",
