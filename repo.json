@@ -18,7 +18,7 @@
         "TestingDalamudApiLevel":  null,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  126,
+        "DownloadCount":  127,
         "DownloadLinkInstall":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.5.8.0/BazookaLens-7.5.8.0.zip",
         "DownloadLinkTesting":  null,
         "DownloadLinkUpdate":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.5.8.0/BazookaLens-7.5.8.0.zip",
@@ -28,7 +28,7 @@
         "Author":  "bloooowfish",
         "Name":  "BunnyHopper",
         "InternalName":  "BunnyHopper",
-        "AssemblyVersion":  "7.58.1.0",
+        "AssemblyVersion":  "7.58.2.0",
         "TestingAssemblyVersion":  null,
         "Description":  "Identifies Leap of Faith course variants on entry, tracks incremental AOI trophy spawns and 0x034E/0x014E server packets, renders live 3D maneuver overlays, and records 60Hz telemetry.",
         "Punchline":  "Real-time 3D route guide, packet tracker, and 60Hz telemetry recorder for Leap of Faith.",
@@ -45,10 +45,10 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  1,
-        "DownloadLinkInstall":  "https://github.com/bloooowfish/BunnyHopper/releases/download/7.58.1.0/BunnyHopper-7.58.1.0.zip",
+        "DownloadLinkInstall":  "https://github.com/bloooowfish/BunnyHopper/releases/download/7.58.2.0/BunnyHopper-7.58.2.0.zip",
         "DownloadLinkTesting":  null,
-        "DownloadLinkUpdate":  "https://github.com/bloooowfish/BunnyHopper/releases/download/7.58.1.0/BunnyHopper-7.58.1.0.zip",
-        "LastUpdate":  1798566971
+        "DownloadLinkUpdate":  "https://github.com/bloooowfish/BunnyHopper/releases/download/7.58.2.0/BunnyHopper-7.58.2.0.zip",
+        "LastUpdate":  1798614111
     },
     {
         "Author":  "bloooowfish",
