@@ -3,14 +3,16 @@
         "Author":  "bloooowfish",
         "Name":  "Bazooka Lens",
         "InternalName":  "BazookaLens",
-        "AssemblyVersion":  "7.5.8.0",
+        "AssemblyVersion":  "7.58.1.0",
         "TestingAssemblyVersion":  null,
-        "Description":  "Adds /blens commands and a settings window for scaled full-frame or region screenshots, UI hide/restore, custom save paths, keyboard shortcuts, and ReShade post-effects capture when available.",
-        "Punchline":  "Native high-resolution screenshots with region, hotkey, and ReShade post-effects support.",
+        "Description":  "Temporarily scales the FFXIV render target (up to 4x within safe 8192px limits) or solves scale from a target long edge, hides game UI, and captures full-frame or cropped screenshots with optional ReShade post-effects and before/after _raw copies. Includes a dockable GPose mini viewfinder bar, click-through region editor with 7 dual-stroke framing guides and magnetic snapping, shot profiles, self-timer, background 24-bit PNG/4:4:4 JPEG/BMP saving, Share JPG and clipboard copy, filename templates, in-game 100% focus loupe, 1-click recovery diagnostics, and English/Korean UI.",
+        "Punchline":  "Native high-resolution screenshots with GPose mini viewfinder, framing guides, profiles, focus loupe, and ReShade support.",
         "ApplicableVersion":  "any",
         "Tags":  [
                      "screenshot",
                      "capture",
+                     "gpose",
+                     "reshade",
                      "diagnostics"
                  ],
         "RepoUrl":  "https://github.com/bloooowfish/BazookaLens",
@@ -19,10 +21,10 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  128,
-        "DownloadLinkInstall":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.5.8.0/BazookaLens-7.5.8.0.zip",
+        "DownloadLinkInstall":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.58.1.0/BazookaLens-7.58.1.0.zip",
         "DownloadLinkTesting":  null,
-        "DownloadLinkUpdate":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.5.8.0/BazookaLens-7.5.8.0.zip",
-        "LastUpdate":  1796147489
+        "DownloadLinkUpdate":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.58.1.0/BazookaLens-7.58.1.0.zip",
+        "LastUpdate":  1798655104
     },
     {
         "Author":  "bloooowfish",
@@ -96,7 +98,7 @@
         "TestingDalamudApiLevel":  null,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  242,
+        "DownloadCount":  243,
         "DownloadLinkInstall":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.58.3.1/WhereIsMyHead-7.58.3.1.zip",
         "DownloadLinkTesting":  null,
         "DownloadLinkUpdate":  "https://github.com/bloooowfish/Where-Is-My-Head-Plugin/releases/download/7.58.3.1/WhereIsMyHead-7.58.3.1.zip",
