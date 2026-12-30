@@ -3,10 +3,10 @@
         "Author":  "bloooowfish",
         "Name":  "Bazooka Lens",
         "InternalName":  "BazookaLens",
-        "AssemblyVersion":  "7.58.1.0",
+        "AssemblyVersion":  "7.58.1.1",
         "TestingAssemblyVersion":  null,
-        "Description":  "Temporarily scales the FFXIV render target (up to 4x within safe 8192px limits) or solves scale from a target long edge, hides game UI, and captures full-frame or cropped screenshots with optional ReShade post-effects and before/after _raw copies. Includes a dockable GPose mini viewfinder bar, click-through region editor with 7 dual-stroke framing guides and magnetic snapping, shot profiles, self-timer, background 24-bit PNG/4:4:4 JPEG/BMP saving, Share JPG and clipboard copy, filename templates, in-game 100% focus loupe, 1-click recovery diagnostics, and English/Korean UI.",
-        "Punchline":  "Native high-resolution screenshots with GPose mini viewfinder, framing guides, profiles, focus loupe, and ReShade support.",
+        "Description":  "Temporarily scales the game render target and hides UI to capture high-resolution full-frame or cropped screenshots, including ReShade effects. Includes a GPose mini bar, framing guides, profiles, fast PNG/JPEG sharing, and an in-game focus loupe.",
+        "Punchline":  "Native high-resolution screenshots with GPose framing tools and ReShade support.",
         "ApplicableVersion":  "any",
         "Tags":  [
                      "screenshot",
@@ -21,10 +21,10 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  128,
-        "DownloadLinkInstall":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.58.1.0/BazookaLens-7.58.1.0.zip",
+        "DownloadLinkInstall":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.58.1.1/BazookaLens-7.58.1.1.zip",
         "DownloadLinkTesting":  null,
-        "DownloadLinkUpdate":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.58.1.0/BazookaLens-7.58.1.0.zip",
-        "LastUpdate":  1798655104
+        "DownloadLinkUpdate":  "https://github.com/bloooowfish/BazookaLens/releases/download/7.58.1.1/BazookaLens-7.58.1.1.zip",
+        "LastUpdate":  1798655474
     },
     {
         "Author":  "bloooowfish",
